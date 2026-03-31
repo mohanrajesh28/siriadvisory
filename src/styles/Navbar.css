@@ -1,0 +1,117 @@
+.navbar {
+    height: 90px;
+    background-color: #ffffff;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+}
+
+.nav-container {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.logo {
+    font-family: var(--font-serif);
+    font-size: 26px;
+    font-weight: 700;
+    color: var(--primary-green) !important;
+    letter-spacing: -0.5px;
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+.logo span {
+    font-weight: 400;
+    color: var(--text-dark) !important;
+    margin-left: 6px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.nav-item {
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--text-dark);
+    position: relative;
+    padding: 8px 0;
+    display: inline-block;
+    transition: color 0.3s ease;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.nav-item:hover {
+    color: var(--primary-green);
+}
+
+/* Premium sliding underline effect */
+.nav-item::after {
+    content: '';
+    position: absolute;
+    bottom: -1px; /* Just below text */
+    left: 0;
+    width: 0;
+    height: 2.5px;
+    background-color: var(--primary-green);
+    transition: width 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    z-index: 10;
+}
+
+.nav-item:hover::after {
+    width: 100%;
+}
+
+.nav-contact-btn {
+    margin-left: 8px;
+    font-size: 14px;
+    padding: 12px 28px !important;
+    letter-spacing: 0.5px;
+    border-radius: 4px;
+}
+
+/* Mobile Menu Toggle (Hidden on desktop) */
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    gap: 6px;
+    cursor: pointer;
+}
+
+.menu-toggle span {
+    width: 24px;
+    height: 2px;
+    background-color: var(--text-dark);
+}
+
+/* Responsive Design */
+@media (max-width: 991px) {
+    .nav-links {
+        gap: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        height: 70px;
+    }
+
+    .nav-links {
+        display: none; 
+    }
+
+    .menu-toggle {
+        display: flex;
+    }
+}

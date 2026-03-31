@@ -1,0 +1,152 @@
+.services-hero {
+    padding: 120px 0 80px 0;
+    background-color: #ffffff;
+    text-align: center;
+}
+
+.services-title {
+    font-size: 64px;
+    margin-bottom: 20px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.services-title i {
+    font-style: italic;
+    color: var(--primary-green);
+}
+
+.services-subtitle {
+    font-size: 18px;
+    color: var(--text-muted);
+    max-width: 600px;
+    margin: 0 auto;
+    line-height: 1.8;
+}
+
+/* Services Grid */
+.services-main-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+.service-detail-card {
+    display: flex;
+    gap: 30px;
+    padding: 50px;
+    background-color: #ffffff;
+    border: 1px solid var(--border-color);
+    transition: all 0.3s ease;
+}
+
+.service-detail-card:hover {
+    border-color: var(--primary-green);
+    box-shadow: 0 20px 40px rgba(0, 71, 51, 0.05);
+}
+
+.service-icon-box {
+    width: 64px;
+    height: 64px;
+    background-color: rgba(0, 71, 51, 0.05);
+    color: var(--primary-green);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    flex-shrink: 0;
+}
+
+.service-info h3 {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.service-info p {
+    font-size: 15px;
+    color: var(--text-muted);
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+.service-list {
+    list-style: none;
+    padding: 0;
+}
+
+.service-list li {
+    font-size: 14px;
+    color: var(--text-dark);
+    margin-bottom: 12px;
+    padding-left: 20px;
+    position: relative;
+}
+
+.service-list li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 8px;
+    width: 6px;
+    height: 6px;
+    background-color: var(--primary-green);
+    border-radius: 50%;
+}
+
+/* Process Section */
+.process-section {
+    background-color: #fcfcfc;
+}
+
+.process-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    margin-top: 60px;
+}
+
+.process-step {
+    text-align: center;
+}
+
+.step-num {
+    font-family: var(--font-serif);
+    font-size: 48px;
+    color: var(--primary-green);
+    opacity: 0.15;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.process-step h4 {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.process-step p {
+    font-size: 14px;
+    color: var(--text-muted);
+    line-height: 1.6;
+}
+
+/* Responsive Services */
+@media (max-width: 992px) {
+    .services-main-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .process-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .services-title {
+        font-size: 42px;
+    }
+
+    .process-grid {
+        grid-template-columns: 1fr;
+    }
+}
